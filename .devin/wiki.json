@@ -46,18 +46,30 @@
       "title": "Overview",
       "purpose": "Front-door explanation of the VibeBB public site, the product idea, the audience, and how to navigate the repository.",
       "page_notes": [
-        "Primary sources: `README.md`, `index.html`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "Keep this page a router. Explain Vibe BreadBoarding and the public purpose of the site without duplicating every protocol detail. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Link first-time readers to Product Story and Audience, then Agent Family Topology, Protocols, and AgentCanvas Operations. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `README.md`, `index.html`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "Keep this page a router. Explain Vibe BreadBoarding and the public purpose of the site without duplicating every protocol detail. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Link first-time readers to Product Story and Audience, then Agent Family Topology, Protocols, and AgentCanvas Operations. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ]
     },
     {
       "title": "Product Story and Audience",
       "purpose": "Explain the Vibe BreadBoarding concept, why hardware design needs recorded rationale, who the family serves, and how the site positions the product.",
       "page_notes": [
-        "Primary sources: `README.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "Use the README's own framing. Do not invent a company story, customer claims, or product names beyond what the repository states. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Connect the story to the loop shown on the site and to the distinction from LLM-only CAD. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `README.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "Use the README's own framing. Do not invent a company story, customer claims, or product names beyond what the repository states. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Connect the story to the loop shown on the site and to the distinction from LLM-only CAD. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Overview"
     },
@@ -65,9 +77,15 @@
       "title": "Site Information Architecture",
       "purpose": "Map the public pages/files, documentation set, reading order, and relationship between README, index.html, docs, assets, and security policy.",
       "page_notes": [
-        "Primary sources: `README.md`, `index.html`, `docs/agent-canvas.md`, `docs/handoffs.md`, `docs/liaison-protocol.md`, `docs/records-protocol.md`, `docs/roadmap.md`, `SECURITY.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `docs/agent-canvas.md` sections include: Running VibeBB on Agent Canvas / OpenHands; Prerequisites; Install and enable the plugins; Model lanes: author and review; Agent profiles; Secrets | `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP). Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "This repository has a small surface; completeness matters more than scale. Do not invent missing pages, build systems, or app routes. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Present a compact reading order for newcomers, operators, protocol implementers, and security reviewers. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `README.md`, `index.html`, `docs/agent-canvas.md`, `docs/handoffs.md`, `docs/liaison-protocol.md`, `docs/records-protocol.md`, `docs/roadmap.md`, `SECURITY.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `docs/agent-canvas.md` sections include: Running VibeBB on Agent Canvas / OpenHands; Prerequisites; Install and enable the plugins; Model lanes: author and review; Agent profiles; Secrets | `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP). Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "This repository has a small surface; completeness matters more than scale. Do not invent missing pages, build systems, or app routes. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Present a compact reading order for newcomers, operators, protocol implementers, and security reviewers. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Overview"
     },
@@ -75,18 +93,30 @@
       "title": "Public Static Website",
       "purpose": "Parent page for the static HTML/CSS/asset surface that Cloudflare Pages publishes.",
       "page_notes": [
-        "Primary sources: `index.html`, `assets/vibebb-silkscreen.svg`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "This is a static site, not a generated web app. There is no package.json, build step, backend, or CI-driven bundling in this repository. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Use child pages for structure, styling, copy, assets, and browser/runtime constraints. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `index.html`, `assets/vibebb-silkscreen.svg`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "This is a static site, not a generated web app. There is no package.json, build step, backend, or CI-driven bundling in this repository. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Use child pages for structure, styling, copy, assets, and browser/runtime constraints. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ]
     },
     {
       "title": "index.html Structure",
       "purpose": "Document the sections, navigation, text, links, diagrams/visual elements, and externally visible calls to action in index.html.",
       "page_notes": [
-        "Primary sources: `index.html`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "Describe only what exists in the file. Since the repository root is public, every committed markup choice is part of the public product surface. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Connect section content to the relevant docs pages and agent-family topology rather than treating the HTML as isolated markup. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `index.html`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "Describe only what exists in the file. Since the repository root is public, every committed markup choice is part of the public product surface. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Connect section content to the relevant docs pages and agent-family topology rather than treating the HTML as isolated markup. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Public Static Website"
     },
@@ -94,9 +124,15 @@
       "title": "Styling, Layout, and Accessibility",
       "purpose": "Document visual layout, typography, responsive behavior, contrast/readability considerations, semantic HTML, and accessibility implications of the static page.",
       "page_notes": [
-        "Primary sources: `index.html`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "Do not claim formal accessibility compliance unless the repository contains evidence for it. Describe structural properties and visible constraints, not certification. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Cross-link visual/brand asset usage and note where manual browser inspection is required because there is no automated accessibility lane. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `index.html`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "Do not claim formal accessibility compliance unless the repository contains evidence for it. Describe structural properties and visible constraints, not certification. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Cross-link visual/brand asset usage and note where manual browser inspection is required because there is no automated accessibility lane. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Public Static Website"
     },
@@ -104,9 +140,15 @@
       "title": "Copy, Language, and Claims Boundary",
       "purpose": "Explain bilingual English/Japanese copy, terminology, tone, claims about determinism and AI, forbidden overclaims, and wording consistency across README/site/docs.",
       "page_notes": [
-        "Primary sources: `index.html`, `README.md`, `docs/roadmap.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `docs/roadmap.md` sections include: VibeBB family roadmap; 1. On-target debugging for firmware and fpga; 2. Vision-informed, any-angle placement and routing; 3. AI listening review for bard; 4. Marketplace registration; 5. Cloud `/launch` links. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "Public wording must separate shipped capability from future vision. Do not call VibeBB the owner/producer of user products and do not use unverified superlatives. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Connect to roadmap and security pages. Highlight that English comes before Japanese in the README/docs convention. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `index.html`, `README.md`, `docs/roadmap.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `docs/roadmap.md` sections include: VibeBB family roadmap; 1. On-target debugging for firmware and fpga; 2. Vision-informed, any-angle placement and routing; 3. AI listening review for bard; 4. Marketplace registration; 5. Cloud `/launch` links. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "Public wording must separate shipped capability from future vision. Do not call VibeBB the owner/producer of user products and do not use unverified superlatives. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Connect to roadmap and security pages. Highlight that English comes before Japanese in the README/docs convention. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Public Static Website"
     },
@@ -114,9 +156,15 @@
       "title": "Brand Assets and Silkscreen SVG",
       "purpose": "Document the silkscreen SVG, visual identity, file format, usage in the public site, and constraints around logos/marks.",
       "page_notes": [
-        "Primary sources: `assets/vibebb-silkscreen.svg`, `index.html`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "The asset is a public brand/visual artifact. Do not imply it belongs on generated engineering drawings; family rules intentionally keep producer marks off drawings. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Explain how the SVG supports the site identity without confusing it with product ownership marks. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `assets/vibebb-silkscreen.svg`, `index.html`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "The asset is a public brand/visual artifact. Do not imply it belongs on generated engineering drawings; family rules intentionally keep producer marks off drawings. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Explain how the SVG supports the site identity without confusing it with product ownership marks. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Public Static Website"
     },
@@ -124,9 +172,15 @@
       "title": "Browser Behavior and Site Constraints",
       "purpose": "Document browser-visible behavior, external links, static-file caching/deployment implications, lack of JavaScript build tooling, and practical manual verification expectations.",
       "page_notes": [
-        "Primary sources: `index.html`, `README.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "Because there is no app runtime, most correctness is content, links, rendering, and deployment visibility. Do not invent client-side behavior that is absent from the HTML. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Connect to Deployment, Cloudflare Pages, and Verification pages for what can and cannot be checked mechanically. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `index.html`, `README.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "Because there is no app runtime, most correctness is content, links, rendering, and deployment visibility. Do not invent client-side behavior that is absent from the HTML. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Connect to Deployment, Cloudflare Pages, and Verification pages for what can and cannot be checked mechanically. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Public Static Website"
     },
@@ -134,18 +188,30 @@
       "title": "Agent Family Topology",
       "purpose": "Parent page for the 11-plugin family map, ownership boundaries, handoffs, and UX-creator coordination role.",
       "page_notes": [
-        "Primary sources: `README.md`, `docs/handoffs.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP). Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "The public family topology is 11 plugins. Do not include acd-agent or unrelated experiments as product sisters. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Use child pages for the plugin map, handoff ownership, and UX hub behavior. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `README.md`, `docs/handoffs.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP). Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "The public family topology is 11 plugins. Do not include acd-agent or unrelated experiments as product sisters. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Use child pages for the plugin map, handoff ownership, and UX hub behavior. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ]
     },
     {
       "title": "Eleven Plugin Map",
       "purpose": "Document each sister plugin's target, domain contribution, public name/slug, and how the family covers UX, circuit, mechanical, firmware, FPGA, wire, simulation, production, dashboard, documentation, and sound.",
       "page_notes": [
-        "Primary sources: `README.md`, `docs/handoffs.md`, `index.html`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP). Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "Use the exact sister names and slugs documented in the family. Do not invent new agents or collapse distinct roles together. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "A table is appropriate here. Link each role to handoff types it produces or consumes without claiming access to sibling repo internals beyond documented interfaces. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `README.md`, `docs/handoffs.md`, `index.html`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP). Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "Use the exact sister names and slugs documented in the family. Do not invent new agents or collapse distinct roles together. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "A table is appropriate here. Link each role to handoff types it produces or consumes without claiming access to sibling repo internals beyond documented interfaces. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Agent Family Topology"
     },
@@ -153,9 +219,15 @@
       "title": "Sister Ownership and Handoffs",
       "purpose": "Document artifact ownership, design handoffs, simulation requests/answers, manufacturing handoffs, ECR/ECO change control, and planned versus merged handoffs.",
       "page_notes": [
-        "Primary sources: `docs/handoffs.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP). Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "A handoff is a validated artifact plus provenance, not permission to edit another plugin's authoritative input. Planned handoffs must remain clearly labeled as planned. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Cross-link SLP/VRP/provenance pages and emphasize ownership boundaries. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `docs/handoffs.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP). Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "A handoff is a validated artifact plus provenance, not permission to edit another plugin's authoritative input. Planned handoffs must remain clearly labeled as planned. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Cross-link SLP/VRP/provenance pages and emphasize ownership boundaries. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Agent Family Topology"
     },
@@ -163,9 +235,15 @@
       "title": "UX-creator Hub and Producer Role",
       "purpose": "Explain UX-creator's coordinator/producer role, sister registry, liaison initiation, family VRP hub aggregation, and why UX does not own sister implementation truth.",
       "page_notes": [
-        "Primary sources: `README.md`, `docs/handoffs.md`, `docs/liaison-protocol.md`, `docs/records-protocol.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP) | `docs/liaison-protocol.md` sections include: Sister Liaison Protocol (SLP) v2; Request: `liaison/<id>.ux-request.json`; Response: `liaison/<id>.ux-response.json`; Liaison states (UX-creator `liaison status`); Rules. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "UX coordinates but does not absorb sister responsibility. A UX request or plan is not proof that a sister completed work. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Connect this page to liaison states, response reconciliation, and family impression aggregation. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `README.md`, `docs/handoffs.md`, `docs/liaison-protocol.md`, `docs/records-protocol.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP) | `docs/liaison-protocol.md` sections include: Sister Liaison Protocol (SLP) v2; Request: `liaison/<id>.ux-request.json`; Response: `liaison/<id>.ux-response.json`; Liaison states (UX-creator `liaison status`); Rules. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "UX coordinates but does not absorb sister responsibility. A UX request or plan is not proof that a sister completed work. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Connect this page to liaison states, response reconciliation, and family impression aggregation. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Agent Family Topology"
     },
@@ -173,18 +251,30 @@
       "title": "Protocols",
       "purpose": "Parent page for the public protocol documents: interchange envelope v3, SLP v2, VRP v2, provenance, hashing, and evidence boundaries.",
       "page_notes": [
-        "Primary sources: `docs/handoffs.md`, `docs/liaison-protocol.md`, `docs/records-protocol.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP) | `docs/liaison-protocol.md` sections include: Sister Liaison Protocol (SLP) v2; Request: `liaison/<id>.ux-request.json`; Response: `liaison/<id>.ux-response.json`; Liaison states (UX-creator `liaison status`); Rules | `docs/records-protocol.md` sections include: VibeBB Record Protocol (VRP) v2; Logs; Hash chain; Impressions; Answers and no re-raise; Blind review. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "Protocols are cross-repository contracts. This website documents them publicly but does not implement their validators. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Use child pages for each protocol and keep version identifiers explicit. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `docs/handoffs.md`, `docs/liaison-protocol.md`, `docs/records-protocol.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP) | `docs/liaison-protocol.md` sections include: Sister Liaison Protocol (SLP) v2; Request: `liaison/<id>.ux-request.json`; Response: `liaison/<id>.ux-response.json`; Liaison states (UX-creator `liaison status`); Rules | `docs/records-protocol.md` sections include: VibeBB Record Protocol (VRP) v2; Logs; Hash chain; Impressions; Answers and no re-raise; Blind review. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "Protocols are cross-repository contracts. This website documents them publicly but does not implement their validators. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Use child pages for each protocol and keep version identifiers explicit. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ]
     },
     {
       "title": "Interchange Envelope v3",
       "purpose": "Document the provenance sidecar model, artifact sha256 binding, source workspace paths, producer/consumer expectations, freshness, and why hash identity is necessary but not sufficient.",
       "page_notes": [
-        "Primary sources: `docs/handoffs.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP). Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "The envelope proves which artifact and sources were referenced. It does not prove semantic correctness, gate success, or completion by itself. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Connect to sister handoffs, production imports, and verification boundaries. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `docs/handoffs.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP). Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "The envelope proves which artifact and sources were referenced. It does not prove semantic correctness, gate success, or completion by itself. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Connect to sister handoffs, production imports, and verification boundaries. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Protocols"
     },
@@ -192,9 +282,15 @@
       "title": "Sister Liaison Protocol v2",
       "purpose": "Document `liaison/<id>.ux-request.json` and response files, lifecycle states, hash-bound inputs/artifacts, denial/circularity/staleness rules, and reconciliation.",
       "page_notes": [
-        "Primary sources: `docs/liaison-protocol.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/liaison-protocol.md` sections include: Sister Liaison Protocol (SLP) v2; Request: `liaison/<id>.ux-request.json`; Response: `liaison/<id>.ux-response.json`; Liaison states (UX-creator `liaison status`); Rules. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "A response file existing is not the same as the request being done. States such as open, answered, mismatched, stale, broken, blocked, and circular have distinct meanings. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Use UX-creator as coordinator but keep target-side implementations owned by sister repositories. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `docs/liaison-protocol.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/liaison-protocol.md` sections include: Sister Liaison Protocol (SLP) v2; Request: `liaison/<id>.ux-request.json`; Response: `liaison/<id>.ux-response.json`; Liaison states (UX-creator `liaison status`); Rules. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "A response file existing is not the same as the request being done. States such as open, answered, mismatched, stale, broken, blocked, and circular have distinct meanings. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Use UX-creator as coordinator but keep target-side implementations owned by sister repositories. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Protocols"
     },
@@ -202,9 +298,15 @@
       "title": "VibeBB Record Protocol v2",
       "purpose": "Document decisions, impressions, vision reviews, read receipts, answers/no re-raise, blind review, hash chaining, song receipts, family hub aggregation, and loop/deadlock bounds.",
       "page_notes": [
-        "Primary sources: `docs/records-protocol.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/records-protocol.md` sections include: VibeBB Record Protocol (VRP) v2; Logs; Hash chain; Impressions; Answers and no re-raise; Blind review. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "Records are append-only advisory/evidence logs. They are not verdicts and must not be edited as convenient status flags. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Connect to blind review and loop-prevention bounds; those are core safety properties, not incidental implementation details. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `docs/records-protocol.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/records-protocol.md` sections include: VibeBB Record Protocol (VRP) v2; Logs; Hash chain; Impressions; Answers and no re-raise; Blind review. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "Records are append-only advisory/evidence logs. They are not verdicts and must not be edited as convenient status flags. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Connect to blind review and loop-prevention bounds; those are core safety properties, not incidental implementation details. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Protocols"
     },
@@ -212,9 +314,15 @@
       "title": "Provenance, Hashing, and Evidence Binding",
       "purpose": "Explain how hashes, sidecars, artifact references, timestamps, records, and gates combine into evidence chains without overstating what identity proves.",
       "page_notes": [
-        "Primary sources: `docs/handoffs.md`, `docs/liaison-protocol.md`, `docs/records-protocol.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP) | `docs/liaison-protocol.md` sections include: Sister Liaison Protocol (SLP) v2; Request: `liaison/<id>.ux-request.json`; Response: `liaison/<id>.ux-response.json`; Liaison states (UX-creator `liaison status`); Rules | `docs/records-protocol.md` sections include: VibeBB Record Protocol (VRP) v2; Logs; Hash chain; Impressions; Answers and no re-raise; Blind review. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "Hash binding proves identity/freshness of exact bytes. It does not prove the artifact is correct, safe, manufactured, or physically validated. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Cross-link all three protocol pages and use examples from the documented file shapes rather than inventing schemas. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `docs/handoffs.md`, `docs/liaison-protocol.md`, `docs/records-protocol.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP) | `docs/liaison-protocol.md` sections include: Sister Liaison Protocol (SLP) v2; Request: `liaison/<id>.ux-request.json`; Response: `liaison/<id>.ux-response.json`; Liaison states (UX-creator `liaison status`); Rules | `docs/records-protocol.md` sections include: VibeBB Record Protocol (VRP) v2; Logs; Hash chain; Impressions; Answers and no re-raise; Blind review. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "Hash binding proves identity/freshness of exact bytes. It does not prove the artifact is correct, safe, manufactured, or physically validated. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Cross-link all three protocol pages and use examples from the documented file shapes rather than inventing schemas. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Protocols"
     },
@@ -222,18 +330,30 @@
       "title": "AgentCanvas Operations",
       "purpose": "Parent page for running the family on Agent Canvas/OpenHands: installation, workspace scoping, model lanes, profiles, runtime, records, apps, and troubleshooting.",
       "page_notes": [
-        "Primary sources: `docs/agent-canvas.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/agent-canvas.md` sections include: Running VibeBB on Agent Canvas / OpenHands; Prerequisites; Install and enable the plugins; Model lanes: author and review; Agent profiles; Secrets. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "This page is operational guidance, not a claim that the website itself runs agents. Keep runtime and installation boundaries precise. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Use child pages for installation, runtime/model lanes, and evidence operations. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `docs/agent-canvas.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/agent-canvas.md` sections include: Running VibeBB on Agent Canvas / OpenHands; Prerequisites; Install and enable the plugins; Model lanes: author and review; Agent profiles; Secrets. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "This page is operational guidance, not a claim that the website itself runs agents. Keep runtime and installation boundaries precise. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Use child pages for installation, runtime/model lanes, and evidence operations. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ]
     },
     {
       "title": "Plugin Installation and Workspace Selection",
       "purpose": "Document plugin installation, enabling, workspace scoping, agent profiles, secrets, local runtime prerequisites, and troubleshooting.",
       "page_notes": [
-        "Primary sources: `docs/agent-canvas.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/agent-canvas.md` sections include: Running VibeBB on Agent Canvas / OpenHands; Prerequisites; Install and enable the plugins; Model lanes: author and review; Agent profiles; Secrets. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "Plugin installation makes capabilities available; it does not execute a design workflow. Workspace scoping matters because shared artifacts live in the selected project workspace. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Mention user-side secrets and host prerequisites only at the level documented in `docs/agent-canvas.md`. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `docs/agent-canvas.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/agent-canvas.md` sections include: Running VibeBB on Agent Canvas / OpenHands; Prerequisites; Install and enable the plugins; Model lanes: author and review; Agent profiles; Secrets. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "Plugin installation makes capabilities available; it does not execute a design workflow. Workspace scoping matters because shared artifacts live in the selected project workspace. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Mention user-side secrets and host prerequisites only at the level documented in `docs/agent-canvas.md`. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "AgentCanvas Operations"
     },
@@ -241,9 +361,15 @@
       "title": "Runtime, Model Lanes, and Profiles",
       "purpose": "Document author/review model lanes, agent profiles, local conversation runtime, sub-agent delegation, memory/context boundaries, and why Docker conversation runtime is not used.",
       "page_notes": [
-        "Primary sources: `docs/agent-canvas.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/agent-canvas.md` sections include: Running VibeBB on Agent Canvas / OpenHands; Prerequisites; Install and enable the plugins; Model lanes: author and review; Agent profiles; Secrets. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "The local runtime requirement is technical: nested tool containers are needed. Do not turn it into a vague preference. Model lanes are operational separation, not verdict authority. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Connect to plugin architecture in sister repos only through public behavior documented here. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `docs/agent-canvas.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/agent-canvas.md` sections include: Running VibeBB on Agent Canvas / OpenHands; Prerequisites; Install and enable the plugins; Model lanes: author and review; Agent profiles; Secrets. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "The local runtime requirement is technical: nested tool containers are needed. Do not turn it into a vague preference. Model lanes are operational separation, not verdict authority. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Connect to plugin architecture in sister repos only through public behavior documented here. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "AgentCanvas Operations"
     },
@@ -251,9 +377,15 @@
       "title": "Records, Vision, and Review Operations",
       "purpose": "Document how users/operators read results, records, impressions, vision reviews, apps, automations, and safety notes in AgentCanvas workflows.",
       "page_notes": [
-        "Primary sources: `docs/agent-canvas.md`, `docs/records-protocol.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/agent-canvas.md` sections include: Running VibeBB on Agent Canvas / OpenHands; Prerequisites; Install and enable the plugins; Model lanes: author and review; Agent profiles; Secrets | `docs/records-protocol.md` sections include: VibeBB Record Protocol (VRP) v2; Logs; Hash chain; Impressions; Answers and no re-raise; Blind review. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "Operational review evidence remains advisory unless deterministic gates consume it explicitly. Do not teach users to treat impressions as pass/fail stamps. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Cross-link VRP v2 and troubleshooting guidance. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `docs/agent-canvas.md`, `docs/records-protocol.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/agent-canvas.md` sections include: Running VibeBB on Agent Canvas / OpenHands; Prerequisites; Install and enable the plugins; Model lanes: author and review; Agent profiles; Secrets | `docs/records-protocol.md` sections include: VibeBB Record Protocol (VRP) v2; Logs; Hash chain; Impressions; Answers and no re-raise; Blind review. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "Operational review evidence remains advisory unless deterministic gates consume it explicitly. Do not teach users to treat impressions as pass/fail stamps. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Cross-link VRP v2 and troubleshooting guidance. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "AgentCanvas Operations"
     },
@@ -261,18 +393,30 @@
       "title": "Roadmap, Security, and Maintenance",
       "purpose": "Parent page for future capabilities, security/disclosure, deployment, verification, documentation maintenance, glossary, and repository conventions.",
       "page_notes": [
-        "Primary sources: `docs/roadmap.md`, `SECURITY.md`, `README.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/roadmap.md` sections include: VibeBB family roadmap; 1. On-target debugging for firmware and fpga; 2. Vision-informed, any-angle placement and routing; 3. AI listening review for bard; 4. Marketplace registration; 5. Cloud `/launch` links | `SECURITY.md` sections include: Security Policy; Supported versions; Reporting a vulnerability; Scope notes | `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "This parent separates shipped public documentation from future or operational material. Do not blur roadmap into current capability. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Use child pages for each operational or future-facing concern. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `docs/roadmap.md`, `SECURITY.md`, `README.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/roadmap.md` sections include: VibeBB family roadmap; 1. On-target debugging for firmware and fpga; 2. Vision-informed, any-angle placement and routing; 3. AI listening review for bard; 4. Marketplace registration; 5. Cloud `/launch` links | `SECURITY.md` sections include: Security Policy; Supported versions; Reporting a vulnerability; Scope notes | `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "This parent separates shipped public documentation from future or operational material. Do not blur roadmap into current capability. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Use child pages for each operational or future-facing concern. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ]
     },
     {
       "title": "Roadmap and Future Capabilities",
       "purpose": "Document on-target debugging, vision-informed any-angle placement/routing, AI listening review, marketplace registration, cloud launch links, and the long-term home fabrication vision.",
       "page_notes": [
-        "Primary sources: `docs/roadmap.md`, `README.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/roadmap.md` sections include: VibeBB family roadmap; 1. On-target debugging for firmware and fpga; 2. Vision-informed, any-angle placement and routing; 3. AI listening review for bard; 4. Marketplace registration; 5. Cloud `/launch` links | `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "Every item here is roadmap/future unless the repository documents it as shipped. AI listening review means an audio-capable AI agent, not a human listening panel. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Connect each item to the current protocol or product limitation it is intended to extend. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `docs/roadmap.md`, `README.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `docs/roadmap.md` sections include: VibeBB family roadmap; 1. On-target debugging for firmware and fpga; 2. Vision-informed, any-angle placement and routing; 3. AI listening review for bard; 4. Marketplace registration; 5. Cloud `/launch` links | `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "Every item here is roadmap/future unless the repository documents it as shipped. AI listening review means an audio-capable AI agent, not a human listening panel. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Connect each item to the current protocol or product limitation it is intended to extend. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Roadmap, Security, and Maintenance"
     },
@@ -280,9 +424,15 @@
       "title": "Security and Public Disclosure",
       "purpose": "Document the security policy, disclosure expectations, public-repo risk boundaries, secrets handling, and what users should not commit or expose.",
       "page_notes": [
-        "Primary sources: `SECURITY.md`, `README.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `SECURITY.md` sections include: Security Policy; Supported versions; Reporting a vulnerability; Scope notes | `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "The whole repository root is public. Security wording must be exact and must not imply guarantees beyond the written policy. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Cross-link deployment/public-surface constraints and operational secrets guidance. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `SECURITY.md`, `README.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `SECURITY.md` sections include: Security Policy; Supported versions; Reporting a vulnerability; Scope notes | `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "The whole repository root is public. Security wording must be exact and must not imply guarantees beyond the written policy. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Cross-link deployment/public-surface constraints and operational secrets guidance. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Roadmap, Security, and Maintenance"
     },
@@ -290,9 +440,15 @@
       "title": "Deployment and Cloudflare Pages",
       "purpose": "Document static deployment, repository-root docroot behavior, public file exposure, lack of build pipeline, post-merge verification expectations, and operational caveats.",
       "page_notes": [
-        "Primary sources: `index.html`, `README.md`, `SECURITY.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `SECURITY.md` sections include: Security Policy; Supported versions; Reporting a vulnerability; Scope notes. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "Cloudflare Pages publishes the whole repo root. There is no server-side application behavior in this repository to document. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Explain why even seemingly auxiliary committed files become public and why plans/drafts do not belong here. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `index.html`, `README.md`, `SECURITY.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `SECURITY.md` sections include: Security Policy; Supported versions; Reporting a vulnerability; Scope notes. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "Cloudflare Pages publishes the whole repo root. There is no server-side application behavior in this repository to document. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Explain why even seemingly auxiliary committed files become public and why plans/drafts do not belong here. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Roadmap, Security, and Maintenance"
     },
@@ -300,9 +456,15 @@
       "title": "Verification and Maintenance",
       "purpose": "Document practical verification for a static site: manual/browser inspection, link/content checks, Cloudflare Pages status, repository hygiene, and absence of automated app tests.",
       "page_notes": [
-        "Primary sources: `README.md`, `index.html`, `docs`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "Do not claim a CI test lane that does not exist. Verification claims must name the exact commit and whether visual/browser inspection happened. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Connect to deployment and documentation-map pages. Mention that simple static serving can preview content but does not validate production deployment. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `README.md`, `index.html`, `docs`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "Do not claim a CI test lane that does not exist. Verification claims must name the exact commit and whether visual/browser inspection happened. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Connect to deployment and documentation-map pages. Mention that simple static serving can preview content but does not validate production deployment. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Roadmap, Security, and Maintenance"
     },
@@ -310,9 +472,15 @@
       "title": "Documentation Map and Reading Order",
       "purpose": "Provide a task-oriented index to README, agent-canvas, handoffs, liaison protocol, records protocol, roadmap, security, and site copy.",
       "page_notes": [
-        "Primary sources: `README.md`, `docs/agent-canvas.md`, `docs/handoffs.md`, `docs/liaison-protocol.md`, `docs/records-protocol.md`, `docs/roadmap.md`, `SECURITY.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `docs/agent-canvas.md` sections include: Running VibeBB on Agent Canvas / OpenHands; Prerequisites; Install and enable the plugins; Model lanes: author and review; Agent profiles; Secrets | `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP). Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "This is a navigation page. Do not duplicate protocol details; point readers to the right source and explain when to read it. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Organize by audience: newcomer, operator, protocol implementer, security reviewer, maintainer. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `README.md`, `docs/agent-canvas.md`, `docs/handoffs.md`, `docs/liaison-protocol.md`, `docs/records-protocol.md`, `docs/roadmap.md`, `SECURITY.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `docs/agent-canvas.md` sections include: Running VibeBB on Agent Canvas / OpenHands; Prerequisites; Install and enable the plugins; Model lanes: author and review; Agent profiles; Secrets | `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP). Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "This is a navigation page. Do not duplicate protocol details; point readers to the right source and explain when to read it. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Organize by audience: newcomer, operator, protocol implementer, security reviewer, maintainer. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Roadmap, Security, and Maintenance"
     },
@@ -320,9 +488,15 @@
       "title": "Glossary and Terminology",
       "purpose": "Define VibeBB/Vibe BreadBoarding, sister plugin, target, handoff, provenance envelope, SLP v2, VRP v2, impression, blind review, deterministic gate, and AgentCanvas terms.",
       "page_notes": [
-        "Primary sources: `README.md`, `docs/handoffs.md`, `docs/liaison-protocol.md`, `docs/records-protocol.md`, `docs/agent-canvas.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP) | `docs/liaison-protocol.md` sections include: Sister Liaison Protocol (SLP) v2; Request: `liaison/<id>.ux-request.json`; Response: `liaison/<id>.ux-response.json`; Liaison states (UX-creator `liaison status`); Rules. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "Use repository terminology exactly. Sister is the preferred relationship term, and VibeBB is the tool rather than the owner of user output. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Link glossary entries back to the protocol and family-topology pages. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `README.md`, `docs/handoffs.md`, `docs/liaison-protocol.md`, `docs/records-protocol.md`, `docs/agent-canvas.md`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `docs/handoffs.md` sections include: Agent handoffs in the VibeBB family; Rules every handoff follows; Design artifacts; Simulation requests and answers; Manufacturing; Coordination: liaison (SLP v2) and records (VRP) | `docs/liaison-protocol.md` sections include: Sister Liaison Protocol (SLP) v2; Request: `liaison/<id>.ux-request.json`; Response: `liaison/<id>.ux-response.json`; Liaison states (UX-creator `liaison status`); Rules. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "Use repository terminology exactly. Sister is the preferred relationship term, and VibeBB is the tool rather than the owner of user output. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Link glossary entries back to the protocol and family-topology pages. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Roadmap, Security, and Maintenance"
     },
@@ -330,9 +504,15 @@
       "title": "Repository Conventions and Contribution Boundaries",
       "purpose": "Document English/Japanese ordering, static-repo constraints, no-build workflow, security/publicity rules, commit hygiene, and what kinds of changes belong in this repository versus sister repos.",
       "page_notes": [
-        "Primary sources: `README.md`, `SECURITY.md`, `.github/CODEOWNERS`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `SECURITY.md` sections include: Security Policy; Supported versions; Reporting a vulnerability; Scope notes. Read the actual section text before summarizing because several files use the same headings in English and Japanese.",
-        "This repository is the public site, not the implementation home for agent features. Protocol changes here must match the sister implementations rather than unilaterally redefining them. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository.",
-        "Close the wiki with maintainer guidance: keep public copy precise, avoid drafts in the docroot, and update protocol docs consistently. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        {
+          "content": "Primary sources: `README.md`, `SECURITY.md`, `.github/CODEOWNERS`. Ground every claim in these public files; this small repository should be documented completely rather than inferred from the broader family. Key source structure: `README.md` sections include: VibeBB — Vibe BreadBoarding; Overview; Why \"Vibe BreadBoarding\"?; How it works; The experience loop; Design flow | `SECURITY.md` sections include: Security Policy; Supported versions; Reporting a vulnerability; Scope notes. Read the actual section text before summarizing because several files use the same headings in English and Japanese."
+        },
+        {
+          "content": "This repository is the public site, not the implementation home for agent features. Protocol changes here must match the sister implementations rather than unilaterally redefining them. Keep the shipped/operational/roadmap distinction explicit, and do not extrapolate sister-repository implementation details beyond the public protocol documents in this repository."
+        },
+        {
+          "content": "Close the wiki with maintainer guidance: keep public copy precise, avoid drafts in the docroot, and update protocol docs consistently. Where useful, point readers to the exact document rather than duplicating long protocol text; preserve terminology such as sister plugin, interchange envelope v3, SLP v2, VRP v2, impression, blind review, and deterministic gate."
+        }
       ],
       "parent": "Roadmap, Security, and Maintenance"
     }
